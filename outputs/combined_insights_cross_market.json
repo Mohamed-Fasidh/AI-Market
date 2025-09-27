@@ -1,0 +1,8 @@
+{
+  "insights": [
+    {
+      "title": "Raw AI Output",
+      "recommendation": "```json\n{\n  \"insights\": [\n    {\n      \"title\": \"Category Distribution\",\n      \"recommendation\": \"Developers should focus on creating apps in the FAMILY and GAME categories, as they have the highest demand with 1972 and 1144 instances respectively.\"\n    },\n    {\n      \"title\": \"Rating Analysis\",\n      \"recommendation\": \"App developers should aim to achieve a rating above the mean of 4.19 to be competitive, and investigate ways to prevent low ratings, as the minimum rating is 1.0.\"\n    },\n    {\n      \"title\": \"Market Opportunity\",\n      \"recommendation\": \"There is an opportunity for developers to create apps in the MEDICAL and BUSINESS categories, which have relatively lower instances, to cater to the unmet demand and establish a strong market presence.\"\n    }\n  ]\n}\n```"
+    }
+  ]
+}
